@@ -1,0 +1,6 @@
+{
+  "name": "TypeKey",
+  "description": "Tactile vintage typewriter keyboard for your phone with mechanical sounds, carriage bell, 15 crafted themes, and offline writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

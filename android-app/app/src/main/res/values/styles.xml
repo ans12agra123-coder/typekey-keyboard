@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.TypeKey" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:statusBarColor">#EEF2EE</item>
+        <item name="android:navigationBarColor">#EEF2EE</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
